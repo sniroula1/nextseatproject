@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_stripe/flutter_stripe.dart';
-import 'package:newseat/common/constants/consts.dart';
+//git add .import 'package:newseat/common/constants/consts.dart';
 
 class StripeService {
   StripeService._(); //private constructor
@@ -41,7 +41,7 @@ class StripeService {
         options: Options(
           contentType: Headers.formUrlEncodedContentType,
           headers: {
-            "Authorization": "Bearer $stripeSecretKey",
+           // "Authorization": "Bearer $stripeSecretKey",
             "Content-Type": 'application/x-www-form-urlencoded',
           },
         ),
