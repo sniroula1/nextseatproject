@@ -21,7 +21,7 @@ void main() async {
 }
 
 Future<void> _setup() async {
-  Stripe.publishableKey = stripePublishableKey;
+ // Stripe.publishableKey = stripePublishableKey;
 }
 
 class MyApp extends StatefulWidget {
