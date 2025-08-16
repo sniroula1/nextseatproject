@@ -1,0 +1,162 @@
+{
+  "project_info": {
+    "project_number": "569903431836",
+    "project_id": "sukunextseat",
+    "storage_bucket": "sukunextseat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569903431836:android:d967f490b7df0c9e6bed59",
+        "android_client_info": {
+          "package_name": "com.example.driverapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMovc1WlreelvbuINMs_eyR-reyxI_Z2k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "569903431836-8jk80rm1vj7kevp8rettoefperlcg6v8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.newseat"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569903431836:android:cecace86e89a09c76bed59",
+        "android_client_info": {
+          "package_name": "com.example.newseat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569903431836-kaqst2760tn0uh3e643qkeq3c5ade8j1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.newseat",
+            "certificate_hash": "ee8150ed814cfd6e3c82c0f1edf82af6f4c0ea62"
+          }
+        },
+        {
+          "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMovc1WlreelvbuINMs_eyR-reyxI_Z2k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "569903431836-8jk80rm1vj7kevp8rettoefperlcg6v8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.newseat"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569903431836:android:0857c51724ca965b6bed59",
+        "android_client_info": {
+          "package_name": "com.example.nextseatadmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMovc1WlreelvbuINMs_eyR-reyxI_Z2k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "569903431836-8jk80rm1vj7kevp8rettoefperlcg6v8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.newseat"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569903431836:android:f4ac9ed60db346846bed59",
+        "android_client_info": {
+          "package_name": "com.example.nextseatproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMovc1WlreelvbuINMs_eyR-reyxI_Z2k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569903431836-rit162vqsct1agsu9rrajle0le8v6k7t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "569903431836-8jk80rm1vj7kevp8rettoefperlcg6v8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.newseat"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

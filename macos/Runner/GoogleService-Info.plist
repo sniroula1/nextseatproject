@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>569903431836-fbsvmkpojk8bs0rh0tae56d1blk2anek.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.569903431836-fbsvmkpojk8bs0rh0tae56d1blk2anek</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>569903431836-kaqst2760tn0uh3e643qkeq3c5ade8j1.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBBfFDVNPH9KDqZgLNwCUwCz3pK0CBXftM</string>
+	<key>GCM_SENDER_ID</key>
+	<string>569903431836</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.nextseatproject</string>
+	<key>PROJECT_ID</key>
+	<string>sukunextseat</string>
+	<key>STORAGE_BUCKET</key>
+	<string>sukunextseat.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:569903431836:ios:51710a8b931319156bed59</string>
+</dict>
+</plist>

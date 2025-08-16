@@ -1,0 +1,50 @@
+ Future<User?> signInWithGoogle(BuildContext context)async{
+   try{
+     //1.google sign in package haleko huncha jasle garda suru ma jun jun devices phone ma google login cha tyo display garaucha
+     final GoogleSignInAccount? googleUser = await GoogleSignIn().signIn();
+     print('GoogleSignIn was cancelled by user');
+     if (googleUser == null) {
+       // User canceled the sign-in
+       return null;
+     }
+     //2.jun id ma userle click garcha teslai authenticate garney
+     final GoogleSignInAuthentication? googleAuth = await googleUser?.authentication;
+     //3.userko data google auth ma store huncha tya bata hamile access token ra id token line credential banaunulai
+     if(googleAuth?.accessToken != null && googleAuth?.idToken != null){
+       final credential = GoogleAuthProvider.credential(
+         accessToken: googleAuth?.accessToken,
+         idToken: googleAuth?.idToken,
+       );
+       //4.tyo create gareko credential lai signinwithcred ma pass garne
+       final UserCredential userCredential =
+       await _firebaseAuth.signInWithCredential(credential);
+
+       // if(userCredential != null){
+       //   if(userCredential.additionalUserInfo!.isNewUser){
+       //
+       //   }
+       // }
+
+       return userCredential.user;
+     }
+   }catch(e){
+     print('Error in signInWithGoogle: $e');
+     return null;
+   }
+  }
+
+   Future<void> phoneOtpSignIn(String verificationId, String smsCode, BuildContext context)async{
+
+      PhoneAuthCredential credential = PhoneAuthProvider.credential(
+          verificationId: verificationId,
+          smsCode: smsCode);
+
+      try{
+        await FirebaseAuth.instance.signInWithCredential(credential).then((value) {
+          Get.offAllNamed('/home');
+        });
+      }on FirebaseAuthException catch(e){
+        showSnackBar(context, e.message!);
+      }
+
+    }
